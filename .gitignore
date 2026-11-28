@@ -29,3 +29,4 @@ npm-debug.log*
 docs/.needs-critique
 docs/.production-approved
 .claude/settings.local.json
+.staging-build/
